@@ -32,7 +32,7 @@ x install semantic-release
 
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Signed-Releases** (-1/10) — no releases found
+- **Vulnerabilities** (0/10) — 12 existing vulnerabilities detected
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install semantic-release
 
 ## 流行度
 
-- **Star**: 24,207 · **Fork**: 1,809 · **开放 issue**: 1,547 · **贡献者**: 259
+- **Star**: 24,208 · **Fork**: 1,809 · **开放 issue**: 1,547 · **贡献者**: 259
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install semantic-release
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 6 | 30 | 11 | 1 | 7 | 33 |
-| last60d | 2026-09-30 | 10 | 32 | 16 | 4 | 7 | 36 |
-| 90d | 2026-08-31 | 11 | 45 | 17 | 5 | 7 | 50 |
-| last180d | 2026-06-02 | 18 | 120 | 23 | 13 | 8 | 129 |
-| 360d | 2025-12-04 | 19 | 278 | 32 | 27 | 18 | 290 |
-| last720d | 2024-12-09 | 56 | 584 | 39 | 72 | 26 | 652 |
+| 30d | 2026-10-31 | 6 | 28 | 10 | 1 | 7 | 33 |
+| last60d | 2026-10-01 | 10 | 32 | 16 | 4 | 7 | 36 |
+| 90d | 2026-09-01 | 11 | 45 | 17 | 5 | 7 | 50 |
+| last180d | 2026-06-03 | 18 | 120 | 23 | 13 | 8 | 129 |
+| 360d | 2025-12-05 | 19 | 277 | 32 | 27 | 18 | 290 |
+| last720d | 2024-12-10 | 56 | 582 | 39 | 72 | 26 | 651 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ semantic-release 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:48:28Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:44:36Z._
