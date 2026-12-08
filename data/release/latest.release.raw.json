@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/semantic-release/semantic-release/releases/446602044",
-  "assets_url": "https://api.github.com/repos/semantic-release/semantic-release/releases/446602044/assets",
-  "upload_url": "https://uploads.github.com/repos/semantic-release/semantic-release/releases/446602044/assets{?name,label}",
-  "html_url": "https://github.com/semantic-release/semantic-release/releases/tag/v26.0.1",
-  "id": 446602044,
+  "url": "https://api.github.com/repos/semantic-release/semantic-release/releases/472648861",
+  "assets_url": "https://api.github.com/repos/semantic-release/semantic-release/releases/472648861/assets",
+  "upload_url": "https://uploads.github.com/repos/semantic-release/semantic-release/releases/472648861/assets{?name,label}",
+  "html_url": "https://github.com/semantic-release/semantic-release/releases/tag/v26.0.2",
+  "id": 472648861,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAW8uWM4anps8",
-  "tag_name": "v26.0.1",
+  "node_id": "RE_kwDOAW8uWM4cLAyd",
+  "tag_name": "v26.0.2",
   "target_commitish": "master",
-  "name": "v26.0.1",
+  "name": "v26.0.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-16T04:18:39Z",
-  "updated_at": "2026-11-16T04:19:42Z",
-  "published_at": "2026-11-16T04:19:42Z",
+  "created_at": "2026-12-07T17:01:33Z",
+  "updated_at": "2026-12-07T17:20:29Z",
+  "published_at": "2026-12-07T17:20:29Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/semantic-release/semantic-release/tarball/v26.0.1",
-  "zipball_url": "https://api.github.com/repos/semantic-release/semantic-release/zipball/v26.0.1",
-  "body": "## [26.0.1](https://github.com/semantic-release/semantic-release/compare/v26.0.0...v26.0.1) (2026-11-16)\n\n\n### Bug Fixes\n\n* **deps:** update dependency execa to v10 ([#4258](https://github.com/semantic-release/semantic-release/issues/4258)) ([687aae5](https://github.com/semantic-release/semantic-release/commit/687aae5bc0a62f5526096a0a3e755b2e63d25fe3))\n",
-  "reactions": {
-    "url": "https://api.github.com/repos/semantic-release/semantic-release/releases/446602044/reactions",
-    "total_count": 2,
-    "+1": 2,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/semantic-release/semantic-release/tarball/v26.0.2",
+  "zipball_url": "https://api.github.com/repos/semantic-release/semantic-release/zipball/v26.0.2",
+  "body": "## [26.0.2](https://github.com/semantic-release/semantic-release/compare/v26.0.1...v26.0.2) (2026-12-07)\n\n\n### Bug Fixes\n\n* CI config handling and update @semantic-release/core ([#4383](https://github.com/semantic-release/semantic-release/issues/4383)) ([89b8130](https://github.com/semantic-release/semantic-release/commit/89b8130c25963cdb17d328794cd487381ecccafa))\n* **deps:** update @semantic-release/core to v1.0.0 ([#4382](https://github.com/semantic-release/semantic-release/issues/4382)) ([c4f01b2](https://github.com/semantic-release/semantic-release/commit/c4f01b2c11ea0db69be7d2cde7c48464466cf2fa)), closes [#4351](https://github.com/semantic-release/semantic-release/issues/4351)\n* honor \"ci: false\" from the configuration file ([#4376](https://github.com/semantic-release/semantic-release/issues/4376)) ([1583d9c](https://github.com/semantic-release/semantic-release/commit/1583d9cce25d5d71c8885358af9e9838e9b0446a)), closes [#4371](https://github.com/semantic-release/semantic-release/issues/4371)\n"
 }
