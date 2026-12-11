@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 24,228 · **Forks**: 1,808 · **Open issues**: 1,545 · **Contributors**: 260
+- **Stars**: 24,231 · **Forks**: 1,809 · **Open issues**: 1,545 · **Contributors**: 260
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 32 | 10 | 3 | 4 | 35 |
-| last60d | 2026-10-11 | 10 | 36 | 16 | 5 | 5 | 39 |
-| 90d | 2026-09-11 | 12 | 48 | 19 | 6 | 5 | 48 |
-| last180d | 2026-06-13 | 17 | 115 | 24 | 13 | 5 | 117 |
-| 360d | 2025-12-15 | 20 | 271 | 34 | 26 | 16 | 283 |
-| last720d | 2024-12-20 | 57 | 578 | 41 | 70 | 23 | 646 |
+| 30d | 2026-11-11 | 6 | 32 | 9 | 3 | 4 | 35 |
+| last60d | 2026-10-12 | 10 | 36 | 13 | 5 | 5 | 39 |
+| 90d | 2026-09-12 | 12 | 48 | 19 | 6 | 5 | 48 |
+| last180d | 2026-06-14 | 17 | 113 | 24 | 13 | 5 | 117 |
+| 360d | 2025-12-16 | 20 | 270 | 34 | 26 | 16 | 283 |
+| last720d | 2024-12-21 | 57 | 578 | 41 | 70 | 23 | 645 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for semantic-release lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:45:49Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:33:29Z._
