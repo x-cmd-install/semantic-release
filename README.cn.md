@@ -32,7 +32,7 @@ x install semantic-release
 
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 42 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 44 existing vulnerabilities detected
 
 ## 源代码
 
@@ -43,26 +43,26 @@ x install semantic-release
 ## 发布
 
 - **最新版本**: `v26.0.2` (2026-12-07)
-- **最近提交**: 2026-12-07
+- **最近提交**: 2026-12-11
 
 ## 流行度
 
-- **Star**: 24,231 · **Fork**: 1,809 · **开放 issue**: 1,545 · **贡献者**: 260
+- **Star**: 24,230 · **Fork**: 1,811 · **开放 issue**: 1,545 · **贡献者**: 261
 
 ## 累计统计
 
-- **发布数**: 468 · **已合并 PR**: 1768 · **开放 PR**: 74 · **已关闭 issue**: 1207 · **开放 issue**: 338 · **提交数**: 2279
+- **发布数**: 468 · **已合并 PR**: 1769 · **开放 PR**: 74 · **已关闭 issue**: 1208 · **开放 issue**: 337 · **提交数**: 2280
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 6 | 32 | 9 | 3 | 4 | 35 |
-| last60d | 2026-10-12 | 10 | 36 | 13 | 5 | 5 | 39 |
-| 90d | 2026-09-12 | 12 | 48 | 19 | 6 | 5 | 48 |
-| last180d | 2026-06-14 | 17 | 113 | 24 | 13 | 5 | 117 |
-| 360d | 2025-12-16 | 20 | 270 | 34 | 26 | 16 | 283 |
-| last720d | 2024-12-21 | 57 | 578 | 41 | 70 | 23 | 645 |
+| 30d | 2026-11-12 | 6 | 32 | 10 | 3 | 4 | 36 |
+| last60d | 2026-10-13 | 10 | 37 | 13 | 6 | 4 | 40 |
+| 90d | 2026-09-13 | 12 | 43 | 19 | 7 | 4 | 49 |
+| last180d | 2026-06-15 | 17 | 113 | 24 | 14 | 4 | 118 |
+| 360d | 2025-12-17 | 20 | 269 | 33 | 27 | 15 | 284 |
+| last720d | 2024-12-22 | 57 | 579 | 41 | 71 | 22 | 646 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ semantic-release 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T16:33:30Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:41:10Z._
