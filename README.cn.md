@@ -14,11 +14,11 @@ x install semantic-release
 
 ## 代码洞察
 
-合计: **20,887** 行代码（覆盖前 5 种语言、共 **30** 个文件）。
+合计: **18,475** 行代码（覆盖前 5 种语言、共 **30** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 17,171 | 0 | 0 | 2 |
+| Json | 14,759 | 0 | 0 | 2 |
 | JavaScript | 3,545 | 305 | 483 | 24 |
 | TypeScript | 128 | 514 | 82 | 1 |
 | Yaml | 40 | 0 | 2 | 2 |
@@ -26,13 +26,13 @@ x install semantic-release
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.3 / 10**
+总评分: **7.2 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (4/10) — Found 2/5 approved changesets -- score normalized to 4
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Vulnerabilities** (0/10) — 44 existing vulnerabilities detected
 
 ## 源代码
 
@@ -43,26 +43,26 @@ x install semantic-release
 ## 发布
 
 - **最新版本**: `v26.0.2` (2026-12-07)
-- **最近提交**: 2026-12-11
+- **最近提交**: 2026-12-13
 
 ## 流行度
 
-- **Star**: 24,232 · **Fork**: 1,811 · **开放 issue**: 1,545 · **贡献者**: 261
+- **Star**: 24,234 · **Fork**: 1,811 · **开放 issue**: 1,545 · **贡献者**: 261
 
 ## 累计统计
 
-- **发布数**: 468 · **已合并 PR**: 1769 · **开放 PR**: 76 · **已关闭 issue**: 1210 · **开放 issue**: 335 · **提交数**: 2280
+- **发布数**: 468 · **已合并 PR**: 1777 · **开放 PR**: 74 · **已关闭 issue**: 1210 · **开放 issue**: 335 · **提交数**: 2288
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 30 | 12 | 3 | 4 | 28 |
-| last60d | 2026-10-14 | 10 | 37 | 15 | 6 | 4 | 40 |
-| 90d | 2026-09-14 | 12 | 38 | 21 | 7 | 4 | 45 |
-| last180d | 2026-06-16 | 17 | 112 | 26 | 14 | 4 | 113 |
-| 360d | 2025-12-18 | 20 | 269 | 35 | 27 | 15 | 280 |
-| last720d | 2024-12-23 | 57 | 578 | 43 | 71 | 22 | 646 |
+| 30d | 2026-11-14 | 4 | 36 | 12 | 3 | 4 | 36 |
+| last60d | 2026-10-15 | 10 | 44 | 15 | 6 | 4 | 48 |
+| 90d | 2026-09-15 | 12 | 45 | 21 | 7 | 4 | 53 |
+| last180d | 2026-06-17 | 17 | 118 | 25 | 14 | 4 | 121 |
+| 360d | 2025-12-19 | 20 | 275 | 34 | 27 | 15 | 288 |
+| last720d | 2024-12-24 | 57 | 586 | 41 | 71 | 22 | 653 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ semantic-release 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:55:52Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T16:35:32Z._
