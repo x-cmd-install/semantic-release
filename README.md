@@ -14,11 +14,11 @@ x install semantic-release
 
 ## Code insight
 
-Total: **17,102** lines of code across **30** files in the top 5 languages.
+Total: **17,088** lines of code across **30** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 13,386 | 0 | 0 | 2 |
+| Json | 13,372 | 0 | 0 | 2 |
 | JavaScript | 3,545 | 305 | 483 | 24 |
 | TypeScript | 128 | 514 | 82 | 1 |
 | Yaml | 40 | 0 | 2 | 2 |
@@ -26,11 +26,11 @@ Total: **17,102** lines of code across **30** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.1 / 10**
+Overall score: **7.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 2/6 approved changesets -- score normalized to 3
+- **Code-Review** (4/10) — Found 3/7 approved changesets -- score normalized to 4
 - **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v26.0.3` (2026-12-18)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 24,244 · **Forks**: 1,812 · **Open issues**: 1,546 · **Contributors**: 260
+- **Stars**: 24,248 · **Forks**: 1,813 · **Open issues**: 1,546 · **Contributors**: 260
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1787 · **Open PRs**: 75 · **Closed issues**: 1211 · **Open issues**: 335 · **Commits**: 2302
+- **Releases**: 469 · **Merged PRs**: 1791 · **Open PRs**: 73 · **Closed issues**: 1212 · **Open issues**: 334 · **Commits**: 2306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 17 | 14 | 0 | 1 | 22 |
-| last60d | 2026-10-26 | 8 | 51 | 19 | 5 | 5 | 55 |
-| 90d | 2026-09-26 | 12 | 54 | 23 | 7 | 5 | 59 |
-| last180d | 2026-06-28 | 18 | 118 | 26 | 13 | 5 | 117 |
-| 360d | 2025-12-30 | 21 | 279 | 35 | 28 | 15 | 296 |
-| last720d | 2025-01-04 | 57 | 593 | 42 | 71 | 22 | 665 |
+| 30d | 2026-11-26 | 2 | 20 | 11 | 1 | 0 | 26 |
+| last60d | 2026-10-27 | 8 | 55 | 17 | 6 | 4 | 59 |
+| 90d | 2026-09-27 | 12 | 58 | 21 | 8 | 4 | 63 |
+| last180d | 2026-06-29 | 18 | 116 | 23 | 14 | 4 | 121 |
+| 360d | 2025-12-31 | 21 | 283 | 33 | 29 | 14 | 300 |
+| last720d | 2025-01-05 | 57 | 597 | 40 | 72 | 21 | 668 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for semantic-release lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:44Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:33:28Z._
