@@ -7,7 +7,7 @@ about:
   latestVersion: "v26.0.3"
   latestRelease: "v26.0.3"
   latestPrerelease: "v26.0.2-beta.1"
-  collectedAt: 2027-01-01T07:53:24Z
+  collectedAt: 2027-01-02T07:12:52Z
 timeline:
   created: 2014-09-15
   lastCommit: 2026-12-25
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 24263
   watcher: 61
-  fork: 1812
+  fork: 1811
   release: 469
   contributor: 260
   pullRequest: 2230
@@ -27,7 +27,7 @@ language:
 totalBytes: 156041
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
     mergedPR: 17
     openPR: 12
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 23
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 8
     mergedPR: 53
     openPR: 16
@@ -43,23 +43,23 @@ recent:
     openIssue: 4
     commit: 59
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 12
     mergedPR: 57
-    openPR: 21
+    openPR: 20
     closedIssue: 8
     openIssue: 4
     commit: 62
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 18
-    mergedPR: 108
+    mergedPR: 107
     openPR: 23
     closedIssue: 14
     openIssue: 4
     commit: 112
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 21
     mergedPR: 281
     openPR: 33
@@ -67,13 +67,13 @@ recent:
     openIssue: 12
     commit: 298
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 57
     mergedPR: 592
     openPR: 40
     closedIssue: 72
     openIssue: 21
-    commit: 665
+    commit: 664
 total:
   release: 469
   mergedPR: 1791
@@ -83,7 +83,7 @@ total:
   commit: 2306
 ---
 path: /home/runner/.x-repo/github.com/semantic-release/semantic-release
-collectedAt: 2027-01-01T07:53:27Z
+collectedAt: 2027-01-02T07:12:55Z
 loc:
   Json:
     code: 13372
